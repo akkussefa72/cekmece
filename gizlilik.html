@@ -35,7 +35,7 @@
   <li><strong>Müzik:</strong> Çalan parçanın adı, kapağı ve çalma durumu gösterilir, çalma düğmeleri çalışır.</li>
   <li><strong>Takvim:</strong> İzin verirsen yaklaşan etkinliklerin gösterilir ve oradan yeni etkinlik ekleyebilirsin.</li>
   <li><strong>Mesajlar:</strong> Özelliği açıp izin verirsen son mesajların gösterilir ve çentikten yanıt yazabilirsin. Gönderenlerin adını göstermek için Kişiler kullanılır. Mesajların Mac'inden dışarı çıkmaz.</li>
-  <li><strong>Claude Code:</strong> Özelliği açarsan oturumların durumu ve kullanım bilgisi Mac'indeki Claude Code dosyalarından okunur. Çekmece bu bilgileri hiçbir yere göndermez.</li>
+  <li><strong>Claude Code:</strong> Özelliği açarsan oturumların durumu ve kullanım bilgisi Mac'indeki Claude Code dosyalarından okunur. Çekmece bu bilgileri hiçbir yere göndermez. Çentik açıldığında kullanım limitin eskiyse Çekmece, Mac'indeki Claude Code'dan limiti yenilemesini ister. Bu isteği Claude Code kendi hesabınla Anthropic'e gönderir; Çekmece oturum bilgini görmez.</li>
   <li><strong>Terminal:</strong> Yazdığın komutlar yalnızca Mac'inde çalışır.</li>
   <li><strong>Kamera:</strong> Ayna özelliğini açtığında görüntü yalnızca ekranda gösterilir. Kaydedilmez, gönderilmez.</li>
   <li><strong>Bluetooth:</strong> Bağlanan kulaklık gibi aygıtları gösterebilmek için kullanılır.</li>
@@ -49,7 +49,7 @@
   <li><strong>Şarkı sözleri:</strong> Sözleri açarsan çalan şarkının adı, sanatçısı, albümü ve süresi, sözleri bulmak için lrclib.net hizmetine gönderilir.</li>
   <li><strong>Spotify hesabı:</strong> Ayarlar'dan Spotify hesabını bağlarsan sıradaki şarkılar ve tekrar modu için Spotify'ın sunucularıyla konuşulur. Bağlamazsan Spotify'a hiçbir istek gitmez.</li>
 </ul>
-<p>Bu hizmetler, her internet bağlantısında olduğu gibi IP adresini görebilir. Bunların dışında hiçbir bağlantı kurulmaz. App Store sürümünde bu iki özellik yoktur; o sürüm yalnızca Spotify'da çalan parçanın kapak görselini indirir.</p>
+<p>Bu hizmetler, her internet bağlantısında olduğu gibi IP adresini görebilir. Çekmece bunların dışında hiçbir bağlantı kurmaz; Claude limitini yenileme isteğini yukarıda anlatıldığı gibi Claude Code gönderir. App Store sürümünde bu iki özellik yoktur; o sürüm yalnızca Spotify'da çalan parçanın kapak görselini indirir.</p>
 
 <h2>İzinler</h2>
 <p>Bütün izinler isteğe bağlıdır. İstediğin zaman Sistem Ayarları › Gizlilik ve Güvenlik bölümünden kapatabilirsin. İzin vermediğin özellik çalışmaz, uygulamanın geri kalanı çalışmaya devam eder.</p>
@@ -66,7 +66,7 @@
 <hr>
 
 <h2 lang="en">Privacy Policy (English summary)</h2>
-<p lang="en"><strong>Çekmece does not collect any personal data.</strong> There are no accounts, ads, analytics or tracking, and we operate no server. Calendar events, messages, Claude Code session information, the camera preview, Bluetooth devices, the current track and the files you choose are read only to be shown to you on your Mac and never leave it. The app connects to the internet only for two features you turn on yourself: lyrics (the current song's title, artist, album and duration are sent to lrclib.net) and the optional Spotify account link (Spotify's servers). The App Store edition has neither and only downloads the cover image of the current Spotify track. All permissions are optional and can be turned off at any time in System Settings › Privacy &amp; Security. Contact: <a href="mailto:akkussef72@gmail.com">akkussef72@gmail.com</a></p>
+<p lang="en"><strong>Çekmece does not collect any personal data.</strong> There are no accounts, ads, analytics or tracking, and we operate no server. Calendar events, messages, Claude Code session information, the camera preview, Bluetooth devices, the current track and the files you choose are read only to be shown to you on your Mac and never leave it. The app connects to the internet only for two features you turn on yourself: lyrics (the current song's title, artist, album and duration are sent to lrclib.net) and the optional Spotify account link (Spotify's servers). When the notch opens and your Claude usage limits are out of date, Çekmece asks the Claude Code installed on your Mac to refresh them; Claude Code sends that request to Anthropic with your own account, and Çekmece never sees your sign-in. The App Store edition has neither and only downloads the cover image of the current Spotify track. All permissions are optional and can be turned off at any time in System Settings › Privacy &amp; Security. Contact: <a href="mailto:akkussef72@gmail.com">akkussef72@gmail.com</a></p>
 
 </body>
 </html>
